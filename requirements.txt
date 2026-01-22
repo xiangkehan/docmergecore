@@ -1,0 +1,35 @@
+# DocMergeCore 依赖配置
+
+# 核心依赖
+python-docx>=1.1.0
+python-magic>=0.4.27
+pydantic>=2.5.0
+pathlib2>=2.3.7
+
+# 向量化
+sentence-transformers>=2.2.2
+numpy>=1.24.0
+
+# AI提供商
+openai>=1.0.0
+httpx>=0.25.0
+
+# Supabase
+supabase>=2.0.0
+
+# 异步支持
+asyncio>=3.4.3
+
+# 测试
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# 类型检查
+mypy>=1.7.0
+
+# 代码格式化
+black>=23.0.0
+
+# 开发工具
+pre-commit>=3.6.0
