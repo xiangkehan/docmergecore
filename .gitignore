@@ -72,3 +72,6 @@ docs/.doctrees/
 
 # Logs
 *.log
+
+# Private/Plan
+plan/
